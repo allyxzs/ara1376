@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#160a02"/>
+<text x="40" y="48" font-size="26" font-weight="bold" fill="#fff7ed">ARA 1376 — Folklore Guide · intensity</text>
+<text x="40" y="102" font-size="16" fill="#e7c9a9">The Firefly Lantern</text>
+<rect x="330" y="84" width="208" height="24" rx="12" fill="#fb923c"/>
+<text x="550" y="102" font-size="16" fill="#fff7ed">40.0</text>
+<text x="40" y="154" font-size="16" fill="#e7c9a9">Saci's Whirlwind</text>
+<rect x="330" y="136" width="312" height="24" rx="12" fill="#fb923c"/>
+<text x="654" y="154" font-size="16" fill="#fff7ed">60.0</text>
+<text x="40" y="206" font-size="16" fill="#e7c9a9">The River Serpent</text>
+<rect x="330" y="188" width="468" height="24" rx="12" fill="#fb923c"/>
+<text x="810" y="206" font-size="16" fill="#fff7ed">90.0</text>
+<text x="40" y="258" font-size="16" fill="#e7c9a9">The Headless Mule at Midnight</text>
+<rect x="330" y="240" width="416" height="24" rx="12" fill="#fb923c"/>
+<text x="758" y="258" font-size="16" fill="#fff7ed">80.0</text>
+<text x="40" y="310" font-size="16" fill="#e7c9a9">The Talking Drum</text>
+<rect x="330" y="292" width="260" height="24" rx="12" fill="#fb923c"/>
+<text x="602" y="310" font-size="16" fill="#fff7ed">50.0</text>
+<text x="40" y="362" font-size="16" fill="#e7c9a9">Stars That Came Down</text>
+<rect x="330" y="344" width="156" height="24" rx="12" fill="#fb923c"/>
+<text x="498" y="362" font-size="16" fill="#fff7ed">30.0</text>
+</svg>
