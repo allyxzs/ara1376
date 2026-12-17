@@ -1,0 +1,48 @@
+{
+  "audience_age": 10,
+  "budget_minutes": 60,
+  "stories": [
+    {
+      "title": "The Firefly Lantern",
+      "region": "Atlantic Forest",
+      "minutes": 8,
+      "min_age": 5,
+      "intensity": 4
+    },
+    {
+      "title": "Saci's Whirlwind",
+      "region": "Southeast",
+      "minutes": 10,
+      "min_age": 7,
+      "intensity": 6
+    },
+    {
+      "title": "The River Serpent",
+      "region": "Amazon Basin",
+      "minutes": 14,
+      "min_age": 9,
+      "intensity": 9
+    },
+    {
+      "title": "The Headless Mule at Midnight",
+      "region": "Southeast",
+      "minutes": 12,
+      "min_age": 12,
+      "intensity": 8
+    },
+    {
+      "title": "The Talking Drum",
+      "region": "Northeast",
+      "minutes": 9,
+      "min_age": 6,
+      "intensity": 5
+    },
+    {
+      "title": "Stars That Came Down",
+      "region": "South",
+      "minutes": 7,
+      "min_age": 5,
+      "intensity": 3
+    }
+  ]
+}
